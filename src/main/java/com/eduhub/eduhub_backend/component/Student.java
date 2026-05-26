@@ -4,17 +4,18 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class Student {
-    private int id;
-    private String FirstName;
-    private String LastName;
 
-    public Student(){
+    private int id;
+    private String firstName;
+    private String lastName;
+
+    public Student() {
     }
 
     public Student(int id, String firstName, String lastName) {
         this.id = id;
-        FirstName = firstName;
-        LastName = lastName;
+        this.firstName = firstName;
+        this.lastName = lastName;
     }
 
     public int getId() {
@@ -26,18 +27,18 @@ public class Student {
     }
 
     public String getFirstName() {
-        return FirstName;
+        return firstName;
     }
 
     public void setFirstName(String firstName) {
-        FirstName = firstName;
+        this.firstName = firstName;
     }
 
     public String getLastName() {
-        return LastName;
+        return lastName;
     }
 
     public void setLastName(String lastName) {
-        LastName = lastName;
+        this.lastName = lastName;
     }
 }
