@@ -63,6 +63,17 @@ public class CoursesController {
         return new ResponseEntity<>(courseList,HttpStatus.OK);
     }
 
+    @PutMapping("/query/{code}")
+    public String queryCourse(@PathVariable String code) throws Exception{
+        if(code.startsWith("*")){
+            throw new IllegalArgumentException("It is having a special character");
+        }
+        else if(code.startsWith("6")){
+            throw new RuntimeException();
+        }
+        return code;
+    }
+
     @PutMapping("/updatecourse/{id}")
     public ResponseEntity<Course> updatecourse(@PathVariable("id") int courseCode,@RequestBody Course course){
         for(Course c:courseList){
