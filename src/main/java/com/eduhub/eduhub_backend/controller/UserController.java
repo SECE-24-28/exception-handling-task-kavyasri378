@@ -56,7 +56,7 @@ public class UserController {
         userList.add(new User(user.getUserId(), user.getUserName(), user.getPassword()));
         return new ResponseEntity<>(userList,HttpStatus.OK);
     }
-
+//updating the user by id
     @PutMapping("/update/{id}")
     public ResponseEntity<List<User>> updateUser(@RequestBody User user,@PathVariable("id") int userId){
         for(User u :userList){
@@ -70,6 +70,7 @@ public class UserController {
         throw new ResourceNotFoundException("User","userId",String.valueOf(userId));
     }
 
+    //deteling the user with using ths id
     @DeleteMapping("/delete/{id}")
     public String deleteuser(@PathVariable("id") int userId)throws Exception{
         for(int i=0;i<userList.size();i++){

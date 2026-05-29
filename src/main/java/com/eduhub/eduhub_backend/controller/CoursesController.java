@@ -62,7 +62,7 @@ public class CoursesController {
         courseList.add(new Course(course.getCourseCode(), course.getSubjectName(), course.getCredits()));
         return new ResponseEntity<>(courseList,HttpStatus.OK);
     }
-
+//using of the IllegalArgumentException for handling the unexpeted character
     @PutMapping("/query/{code}")
     public String queryCourse(@PathVariable String code) throws Exception{
         if(code.startsWith("*")){
