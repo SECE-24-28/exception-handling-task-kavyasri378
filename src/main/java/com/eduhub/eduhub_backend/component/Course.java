@@ -7,7 +7,7 @@ public class Course {
     private int courseCode;
     private String subjectName;
     private int credits;
-
+//course
     public Course() {
     }
 
